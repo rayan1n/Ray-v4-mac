@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ray Macro | No Delay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --purple-main: #a855f7;
+        --bg-black: #000000;
+        --card-bg: rgba(255, 255, 255, 0.03);
+      }
+      body {
+        font-family: 'Inter', 'Tajawal', sans-serif;
+        background-color: var(--bg-black);
+        color: #ffffff;
+        margin: 0;
+        overflow-x: hidden;
+      }
+      .glass-card {
+        background: var(--card-bg);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(168, 85, 247, 0.1);
+        transition: all 0.3s ease;
+      }
+      .glass-card:hover {
+        border-color: rgba(168, 85, 247, 0.3);
+      }
+      .purple-glow {
+        box-shadow: 0 0 30px rgba(168, 85, 247, 0.2);
+      }
+      .active-glow {
+        animation: pulse-glow 2s infinite;
+      }
+      @keyframes pulse-glow {
+        0%, 100% { box-shadow: 0 0 20px rgba(168, 85, 247, 0.2); border-color: rgba(168, 85, 247, 0.2); }
+        50% { box-shadow: 0 0 40px rgba(168, 85, 247, 0.5); border-color: rgba(168, 85, 247, 0.6); }
+      }
+      .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: rgba(0,0,0,0.3); }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: var(--purple-main); border-radius: 10px; }
+      
+      /* Slider Styling */
+      input[type=range] { appearance: none; width: 100%; background: transparent; }
+      input[type=range]::-webkit-slider-runnable-track { height: 6px; background: rgba(255,255,255,0.1); border-radius: 3px; }
+      input[type=range]::-webkit-slider-thumb { appearance: none; height: 18px; width: 18px; border-radius: 50%; background: var(--purple-main); cursor: pointer; margin-top: -6px; box-shadow: 0 0 10px rgba(168,85,247,0.5); }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

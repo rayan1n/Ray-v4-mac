@@ -1,0 +1,7 @@
+{
+  "name": "Ray Macro | Fortnite Pro",
+  "description": "0ms Delay Controller Macro with Path Edit Algorithm and Anti-Cheat Protection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
